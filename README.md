@@ -32,6 +32,11 @@ Merge heroes, defend the wall and rebirth for crowns in this casual idle tower d
 
 🔗 https://devlokastudios.github.io/game4.html
 
+### ⭐ 🏹 Hanged Man (coming soon)
+Shoot the rope, not the man! A physics archery game: read the wind, time your shot and cut the condemned free before the noose wins.
+
+🔗 https://devlokastudios.github.io/game5.html
+
 ### 🚗 Turbo Realm Racing
 An action-packed futuristic racing game featuring neon highways, dangerous tracks and ultra-fast gameplay.
 
@@ -67,7 +72,7 @@ The site is plain HTML — no build step. Edit files directly and GitHub Pages p
 | File | What it is |
 | --- | --- |
 | `index.html` | Home page |
-| `game1.html` … `game4.html` | Game pages (Turbo Realm Racing, Runfinity, GorillaVsHumans, Crownmerge) |
+| `game1.html` … `game5.html` | Game pages (Turbo Realm Racing, Runfinity, GorillaVsHumans, Crownmerge, Hanged Man) |
 | `privacy-policy*.html` | Privacy policy hub and per-game policies |
 | `404.html` | "Page not found" page |
 | `assets/css/site.css` | All styles (colours, fonts, layout) |

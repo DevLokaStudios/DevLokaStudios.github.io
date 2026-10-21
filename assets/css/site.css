@@ -61,6 +61,7 @@
 .theme-runfinity { --accent: #d08cff; --accent-2: #ec4899; --star: 240 171 252; }
 .theme-gorilla   { --accent: #a3e635; --accent-2: #f97316; --star: 217 249 157; }
 .theme-crown     { --accent: #fbbf24; --accent-2: #f43f5e; --star: 253 230 138; }
+.theme-hanged    { --accent: #ff7a3d; --accent-2: #ef4444; --star: 255 186 140; }
 
 /* ---------- Base ---------- */
 
@@ -1003,6 +1004,80 @@ ol[role="list"] {
   }
 }
 
+/* Spotlight: one game across the full width of the grid */
+.game-card--spotlight {
+  flex-direction: row;
+  margin-bottom: clamp(16px, 2.4vw, 28px);
+  background:
+    radial-gradient(70% 120% at 100% 50%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 70%),
+    var(--surface);
+  border-color: color-mix(in srgb, var(--accent) 30%, transparent);
+}
+
+.game-card--spotlight .game-card__media {
+  flex: 0 0 54%;
+}
+
+.game-card--spotlight .game-card__media::after {
+  inset: 0 0 0 auto;
+  width: 30%;
+  height: auto;
+  background: linear-gradient(to left, var(--surface), transparent);
+}
+
+.game-card--spotlight .game-card__body {
+  gap: 16px;
+  padding: clamp(28px, 4vw, 48px) clamp(24px, 4vw, 48px) clamp(28px, 4vw, 48px) 8px;
+  align-content: center;
+}
+
+.game-card--spotlight .game-card__title {
+  font-size: clamp(1.75rem, 3.4vw, 2.75rem);
+  letter-spacing: -0.03em;
+}
+
+.game-card--spotlight .game-card__text {
+  font-size: 1.075rem;
+  max-width: 30em;
+}
+
+.game-card__points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.game-card__points li {
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text-2);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+@media (max-width: 760px) {
+  .game-card--spotlight {
+    flex-direction: column;
+  }
+
+  .game-card--spotlight .game-card__media {
+    flex: none;
+  }
+
+  .game-card--spotlight .game-card__media::after {
+    inset: auto 0 0;
+    width: auto;
+    height: 40%;
+    background: linear-gradient(to top, var(--surface), transparent);
+  }
+
+  .game-card--spotlight .game-card__body {
+    padding: 4px 24px 28px;
+  }
+}
+
 /* ---------- Pillars ---------- */
 
 .pillars {
@@ -1472,6 +1547,20 @@ ol[role="list"] {
 
 .prose p + p {
   margin-top: 1em;
+}
+
+.prose ul {
+  margin-top: 1em;
+  padding-left: 1.25em;
+  display: grid;
+  gap: 0.6em;
+  color: var(--text-2);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.prose li::marker {
+  color: var(--accent);
 }
 
 .prose a:not(.btn) {
