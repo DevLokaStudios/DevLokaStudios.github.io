@@ -6,7 +6,7 @@ Website: https://devlokastudios.github.io
 
 ## Games
 
-- **Ring Fight** (in development): shove, throw and belly-flop rivals into the sea. Short, funny rounds for phones.
+- **Ring Fight** (working title, in development): shove, throw and belly-flop rivals into the sea. Short, funny rounds for phones.
 - **Under the Counter** (prototype): an idle tycoon. Run an honest laundromat upstairs and a secret business in the basement.
 
 ## Contact
