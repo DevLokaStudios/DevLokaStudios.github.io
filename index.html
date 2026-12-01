@@ -2,59 +2,95 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DevLokaStudios — Independent Mobile Game Studio</title>
-  <meta name="description" content="DevLokaStudios is an independent mobile game studio making fast-paced, polished games for Android, including Turbo Realm Racing, Runfinity, GorillaVsHumans, Crownmerge: Hero Defense and Hanged Man.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>DevLoka Studios: Games Built for the World</title>
+  <meta name="description" content="DevLoka Studios is a game studio from New Delhi, India, making fun mobile games anyone can pick up and play. Now in development: Ring Fight.">
   <link rel="canonical" href="https://devlokastudios.github.io/">
-  <meta name="theme-color" content="#05070e">
+  <meta name="theme-color" content="#050506">
+  <script>
+    /* Opening animation: once per visit, only on a plain home-page load, never with reduced motion */
+    (function () {
+      try {
+        if (location.hash || sessionStorage.getItem("dl-intro") || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        document.documentElement.classList.add("intro-on");
+      } catch (e) {}
+    })();
+  </script>
 
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="DevLokaStudios">
-  <meta property="og:title" content="DevLokaStudios — Independent Mobile Game Studio">
-  <meta property="og:description" content="DevLokaStudios is an independent mobile game studio making fast-paced, polished games for Android, including Turbo Realm Racing, Runfinity, GorillaVsHumans, Crownmerge: Hero Defense and Hanged Man.">
+  <meta property="og:site_name" content="DevLoka Studios">
+  <meta property="og:title" content="DevLoka Studios: Games Built for the World">
+  <meta property="og:description" content="A game studio from New Delhi, India, making fun mobile games anyone can pick up and play. Now in development: Ring Fight.">
   <meta property="og:url" content="https://devlokastudios.github.io/">
-  <meta property="og:image" content="https://devlokastudios.github.io/assets/img/og/og-home.png">
+  <meta property="og:image" content="https://devlokastudios.github.io/assets/img/og/og-home.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DevLoka Studios: Built for the world">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
-  <link rel="preload" href="assets/fonts/unbounded-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;display=swap">
   <link rel="preload" href="assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/site.css">
-  <script src="assets/js/site.js" defer></script>
+  <link rel="stylesheet" href="assets/css/site.css?v=2026-12-01">
+  <script src="assets/js/site.js?v=2026-12-01" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "DevLokaStudios",
+    "name": "DevLoka Studios",
+    "legalName": "DevLoka Studios Private Limited",
     "url": "https://devlokastudios.github.io/",
-    "logo": "https://devlokastudios.github.io/assets/img/apple-touch-icon.png",
-    "email": "devlokstudiossupport@gmail.com"
+    "logo": "https://devlokastudios.github.io/assets/img/logo-512.png",
+    "slogan": "Built for the world",
+    "email": "devlokstudiossupport@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "New Delhi", "addressCountry": "IN" },
+    "founder": { "@type": "Person", "name": "Aditya Jha", "jobTitle": "Founder & CEO" }
   }
   </script>
 </head>
 <body>
+  <div class="intro" aria-hidden="true">
+    <div class="intro__inner">
+      <svg class="intro__mark" viewBox="0 0 64 64">
+        <defs>
+          <linearGradient id="intro-silver" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#fafafa"/>
+            <stop offset=".55" stop-color="#c4c4c4"/>
+            <stop offset="1" stop-color="#8a8a8f"/>
+          </linearGradient>
+        </defs>
+        <path class="intro__fill" fill="url(#intro-silver)" fill-rule="evenodd" d="M17 14h13a18 18 0 0 1 0 36H17Z M30 23.5a8.5 8.5 0 1 0 0 17a8.5 8.5 0 1 0 0-17Z"/>
+        <path class="intro__stroke intro__d" pathLength="1" d="M17 14h13a18 18 0 0 1 0 36H17Z"/>
+        <circle class="intro__stroke intro__eye" pathLength="1" cx="30" cy="32" r="8.5"/>
+        <circle class="intro__dot" cx="30" cy="32" r="3.2" fill="url(#intro-silver)"/>
+      </svg>
+      <span class="intro__rule"></span>
+      <p class="intro__name">DevLoka Studios</p>
+    </div>
+  </div>
+
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header" data-header>
     <div class="container site-header__inner">
-      <a class="brand" href="./" aria-label="DevLokaStudios home">
-        <img class="brand__mark" src="assets/img/logo-mark.svg" alt="" width="34" height="34">
-        <span class="brand__name">DevLoka<span>Studios</span></span>
+      <a class="brand" href="./" aria-label="DevLoka Studios home">
+        <img class="brand__mark" src="favicon.svg" alt="" width="32" height="32">
+        <span class="brand__name">DevLoka Studios</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
         <span class="nav-toggle__icon" aria-hidden="true"></span>
         <span class="sr-only">Menu</span>
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Main">
-        <a class="site-nav__link" href="./#games">Games</a>
-        <a class="site-nav__link" href="./#studio">Studio</a>
-        <a class="site-nav__link" href="./#contact">Contact</a>
-        <a class="btn btn--primary btn--sm" href="mailto:devlokstudiossupport@gmail.com">Get in touch</a>
+        <a class="site-nav__link" href="#games">Games</a>
+        <a class="site-nav__link" href="#studio">Studio</a>
+        <a class="site-nav__link" href="#contact">Contact</a>
+        <a class="btn btn--primary btn--sm" href="#contact">Get in touch</a>
       </nav>
     </div>
   </header>
@@ -62,215 +98,300 @@
   <main id="main">
     <!-- Hero -->
     <section class="hero" aria-labelledby="hero-title">
-      <canvas class="starfield" data-starfield aria-hidden="true"></canvas>
-      <div class="grid-bg" aria-hidden="true"></div>
-      <div class="glow glow--a" aria-hidden="true"></div>
-      <div class="glow glow--b" aria-hidden="true"></div>
-
+      <div class="hero__cloud" aria-hidden="true"></div>
       <div class="container hero__inner">
-        <div class="hero__copy">
-          <p class="eyebrow eyebrow--pill" data-reveal><span class="eyebrow__dot" aria-hidden="true"></span>Independent mobile game studio</p>
-          <h1 class="display" id="hero-title" data-reveal style="--reveal-delay:.05s">
-            Building worlds <span class="text-gradient">you can play.</span>
-          </h1>
-          <p class="lead" data-reveal style="--reveal-delay:.1s">
-            DevLokaStudios creates fast-paced, polished games for Android — easy to pick up, hard to put down.
-          </p>
-          <div class="actions" data-reveal style="--reveal-delay:.15s">
-            <a class="btn btn--primary btn--lg" href="#games">
-              Explore our games
-              <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-            <a class="btn btn--ghost btn--lg" href="#contact">Contact the studio</a>
-          </div>
-          <div class="hero__featured" data-reveal style="--reveal-delay:.2s">
-            <span class="hero__featured-label">Featured</span>
-            <a class="mini-game theme-gorilla" href="game3.html">
-              <img src="assets/img/games/gorilla-vs-humans.svg" alt="" width="800" height="600">
-              <span>GorillaVsHumans</span>
-            </a>
-            <a class="mini-game theme-crown" href="game4.html">
-              <img src="assets/img/games/crownmerge-hero-defense.svg" alt="" width="800" height="600">
-              <span>Crownmerge · Coming Soon</span>
-            </a>
-            <a class="mini-game theme-hanged" href="game5.html">
-              <img src="assets/img/games/hanged-man.svg" alt="" width="800" height="600">
-              <span>Hanged Man · Coming Soon</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="hero__art" aria-hidden="true" data-reveal style="--reveal-delay:.2s">
-          <div class="stack">
-            <div class="stack__card stack__card--1"><img src="assets/img/games/crownmerge-hero-defense.svg" alt="" width="800" height="600"></div>
-            <div class="stack__card stack__card--2"><img src="assets/img/games/gorilla-vs-humans.svg" alt="" width="800" height="600"></div>
-            <div class="stack__card stack__card--3"><img src="assets/img/games/hanged-man.svg" alt="" width="800" height="600"></div>
-          </div>
+        <p class="hero__eyebrow" data-reveal>Game studio &middot; New Delhi, India</p>
+        <h1 class="wordmark" id="hero-title" data-reveal style="--reveal-delay:.08s">DevLoka Studios</h1>
+        <p class="tagline" data-reveal style="--reveal-delay:.16s"><span>Built for the world</span></p>
+        <p class="hero__lead" data-reveal style="--reveal-delay:.24s">Fun games anyone can pick up and play, made in New Delhi for players all over the world.</p>
+        <div class="actions" data-reveal style="--reveal-delay:.32s">
+          <a class="btn btn--primary" href="#games">
+            See our games
+            <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#contact">Work with us</a>
         </div>
       </div>
+      <a class="hero__now" href="#ring-fight">
+        <img src="assets/img/ring-fight/icon-256.webp" alt="" width="34" height="34">
+        <span><span class="long">Now in development: </span><strong>Ring Fight</strong></span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+      </a>
     </section>
 
-    <!-- Games -->
-    <section class="section" id="games" aria-labelledby="games-title">
+    <div class="ticker-wrap" aria-hidden="true">
+      <div class="ticker">
+        <div class="ticker__track">
+          <span>Shove</span><span>Throw</span><span>Belly-flop</span><span>Yeet!</span><span>Splash</span><span>Last one standing</span>
+          <span>Shove</span><span>Throw</span><span>Belly-flop</span><span>Yeet!</span><span>Splash</span><span>Last one standing</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Games: Ring Fight -->
+    <section class="rf section" id="games" aria-labelledby="games-title">
       <div class="container">
         <div class="section-head" data-reveal>
           <p class="eyebrow">Our games</p>
-          <h2 class="h2" id="games-title">Five worlds, built to be played.</h2>
-          <p class="lead">From neon racetracks and endless runs to all-out arcade chaos, idle castle defense and gallows archery — every game we make is crafted to feel great in your hands.</p>
+          <h2 class="h2 silver" id="games-title">What we&rsquo;re making</h2>
         </div>
 
-        <article class="game-card game-card--spotlight theme-hanged" data-reveal>
-          <div class="game-card__media">
-            <img src="assets/img/games/hanged-man.svg" alt="" width="800" height="600" loading="lazy">
-            <span class="badge game-card__status">Coming Soon</span>
+        <article id="ring-fight" aria-labelledby="rf-title">
+          <figure class="rf-poster" data-reveal>
+            <picture>
+              <source media="(max-width: 640px)" srcset="assets/img/ring-fight/poster-tall-900.webp" width="900" height="1600">
+              <img src="assets/img/ring-fight/poster-wide-1280.webp" srcset="assets/img/ring-fight/poster-wide-1280.webp 1280w, assets/img/ring-fight/poster-wide-1920.webp 1920w" sizes="(max-width: 1280px) 100vw, 1200px" width="1920" height="1080" alt="Ring Fight key art: three cartoon fighters in boxing gloves pose on a lifebuoy raft in the sea, under the Ring Fight logo.">
+            </picture>
+          </figure>
+
+          <div class="rf-main">
+            <div class="phone" data-reveal>
+              <div class="phone__screen">
+                <span class="phone__island" aria-hidden="true"></span>
+                <video data-autoplay muted loop playsinline preload="none" poster="assets/img/ring-fight/video-poster.webp" width="480" height="854" aria-label="Ring Fight gameplay: fighters shove and throw each other off a raft into the sea">
+                  <source src="assets/video/ring-fight-gameplay.mp4" type="video/mp4">
+                </video>
+                <button class="sound-btn" type="button" aria-pressed="false" aria-label="Turn sound on" data-sound>
+                  <svg class="icon-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="m22 9-6 6M16 9l6 6"/></svg>
+                  <svg class="icon-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="rf-info" data-reveal style="--reveal-delay:.08s">
+              <div class="chip-row">
+                <span class="chip"><span class="chip__dot" aria-hidden="true"></span>In development</span>
+                <span class="chip">Android first</span>
+              </div>
+              <h3 class="rf-title" id="rf-title">Ring <span>Fight</span></h3>
+              <p class="rf-pitch">Shove, throw and belly-flop rivals into the sea.</p>
+              <p class="lead">Short, funny rounds on a raft in the open sea. Knock rivals overboard, feed them to the shark and be the last one standing. Rounds are quick, so it&rsquo;s always one more go.</p>
+              <dl class="stats">
+                <div class="stat"><dt>6</dt><dd>Maps</dd></div>
+                <div class="stat"><dt>6</dt><dd>Bosses</dd></div>
+                <div class="stat"><dt>23</dt><dd>Perks</dd></div>
+                <div class="stat"><dt>2&ndash;4</dt><dd>Players online</dd></div>
+              </dl>
+              <div class="actions">
+                <a class="btn btn--primary" href="#contact">
+                  Partner with us
+                  <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+                <a class="btn btn--ghost" href="#rf-shots">See screenshots</a>
+              </div>
+            </div>
           </div>
-          <div class="game-card__body">
-            <div class="game-card__tags"><p class="tag">Physics archery</p><span class="badge">New</span></div>
-            <h3 class="game-card__title"><a href="game5.html">Hanged Man</a></h3>
-            <p class="game-card__text">Shoot the rope, not the man. Read the wind, time your shot and cut the condemned free before the noose wins.</p>
-            <ul class="game-card__points" role="list">
-              <li>45 levels</li>
-              <li>Daily challenge</li>
-              <li>Endless mode</li>
-              <li>Online versus</li>
-            </ul>
-            <span class="game-card__cta" aria-hidden="true">
-              View game
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </span>
+
+          <div class="shots" id="rf-shots">
+            <div class="shots__head" data-reveal>
+              <div>
+                <h4 class="shots__title">From the current build</h4>
+                <p>Real screens from the Ring Fight prototype. Tap one to see it bigger.</p>
+              </div>
+              <div class="rail-nav">
+                <button type="button" data-rail-prev aria-label="Previous screenshots"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
+                <button type="button" data-rail-next aria-label="Next screenshots"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              </div>
+            </div>
+            <div class="rail" data-rail data-reveal>
+              <figure class="shot">
+                <button type="button" data-shot="assets/img/ring-fight/shot-1-900.webp">
+                  <img src="assets/img/ring-fight/shot-1-400.webp" width="400" height="711" loading="lazy" alt="A fighter winds up a belly-flop on a hexagon raft at sunset, rivals waiting in rubber rings.">
+                </button>
+                <figcaption>Winding up<span>Sunset Bay</span></figcaption>
+              </figure>
+              <figure class="shot">
+                <button type="button" data-shot="assets/img/ring-fight/shot-2-900.webp">
+                  <img src="assets/img/ring-fight/shot-2-400.webp" width="400" height="711" loading="lazy" alt="Two rivals fly off the raft at once, with DOUBLE OUT and YEET written across the screen.">
+                </button>
+                <figcaption>Double out!<span>Sunset Bay</span></figcaption>
+              </figure>
+              <figure class="shot">
+                <button type="button" data-shot="assets/img/ring-fight/shot-3-900.webp">
+                  <img src="assets/img/ring-fight/shot-3-400.webp" width="400" height="711" loading="lazy" alt="A shark leaps out of the lagoon and chomps a rival who was knocked off the raft.">
+                </button>
+                <figcaption>Shark chomp<span>Sunny Lagoon</span></figcaption>
+              </figure>
+              <figure class="shot">
+                <button type="button" data-shot="assets/img/ring-fight/shot-4-900.webp">
+                  <img src="assets/img/ring-fight/shot-4-400.webp" width="400" height="711" loading="lazy" alt="A rival is thrown overboard between ice floes on an icy raft.">
+                </button>
+                <figcaption>Overboard!<span>Frozen Fjord</span></figcaption>
+              </figure>
+              <figure class="shot">
+                <button type="button" data-shot="assets/img/ring-fight/shot-5-900.webp">
+                  <img src="assets/img/ring-fight/shot-5-400.webp" width="400" height="711" loading="lazy" alt="Three rivals knocked out at once beside a lighthouse at night: TRIPLE OUT.">
+                </button>
+                <figcaption>Triple out<span>Storm Reef</span></figcaption>
+              </figure>
+              <figure class="shot">
+                <button type="button" data-shot="assets/img/ring-fight/shot-6-900.webp">
+                  <img src="assets/img/ring-fight/shot-6-400.webp" width="400" height="711" loading="lazy" alt="The victory screen with a big green VICTORY banner and coins earned.">
+                </button>
+                <figcaption>Victory<span>Storm Reef</span></figcaption>
+              </figure>
+            </div>
           </div>
         </article>
+      </div>
+    </section>
 
-        <div class="game-grid game-grid--2">
-          <article class="game-card game-card--featured theme-gorilla" data-reveal>
-            <div class="game-card__media">
-              <img src="assets/img/games/gorilla-vs-humans.svg" alt="" width="800" height="600" loading="lazy">
-            </div>
-            <div class="game-card__body">
-              <div class="game-card__tags"><p class="tag">Arcade action</p><span class="badge">Featured</span></div>
-              <h3 class="game-card__title"><a href="game3.html">GorillaVsHumans</a></h3>
-              <p class="game-card__text">Play as a powerful gorilla and fight through waves of humans in chaotic, interactive environments.</p>
-              <span class="game-card__cta" aria-hidden="true">
-                View game
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-              </span>
-            </div>
-          </article>
-          <article class="game-card game-card--featured theme-crown" data-reveal style="--reveal-delay:0.08s">
-            <div class="game-card__media">
-              <img src="assets/img/games/crownmerge-hero-defense.svg" alt="" width="800" height="600" loading="lazy">
-              <span class="badge game-card__status">Coming Soon</span>
-            </div>
-            <div class="game-card__body">
-              <div class="game-card__tags"><p class="tag">Idle tower defense</p><span class="badge">Coming Soon</span></div>
-              <h3 class="game-card__title"><a href="game4.html">Crownmerge: Hero Defense</a></h3>
-              <p class="game-card__text">Merge heroes, defend the wall and rebirth for crowns in this idle tower defense!</p>
-              <span class="game-card__cta" aria-hidden="true">
-                View game
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-              </span>
-            </div>
-          </article>
-        </div>
+    <!-- Games: Under the Counter -->
+    <section class="section" id="under-the-counter" aria-labelledby="utc-title" style="padding-top:0">
+      <div class="container">
+        <article class="utc-card" data-reveal>
+          <div class="utc-art">
+            <svg viewBox="0 0 640 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A big glowing question mark inside a washing machine door. Under the Counter is still under wraps.">
+              <defs>
+                <radialGradient id="q-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#45d68c" stop-opacity=".28"/><stop offset=".6" stop-color="#45d68c" stop-opacity=".06"/><stop offset="1" stop-color="#45d68c" stop-opacity="0"/></radialGradient>
+                <linearGradient id="q-ring" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4f6"/><stop offset=".55" stop-color="#a9a9b1"/><stop offset="1" stop-color="#5d5d66"/></linearGradient>
+                <radialGradient id="q-glass" cx=".42" cy=".36" r=".75"><stop offset="0" stop-color="#11261d"/><stop offset=".7" stop-color="#08120d"/><stop offset="1" stop-color="#030605"/></radialGradient>
+                <linearGradient id="q-mark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8ffe3"/><stop offset=".5" stop-color="#45d68c"/><stop offset="1" stop-color="#1c9c5e"/></linearGradient>
+                <filter id="q-soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+              </defs>
 
-        <h3 class="subhead" data-reveal>More games</h3>
-        <div class="game-grid game-grid--2">
-          <article class="game-card game-card--compact theme-turbo" data-reveal>
-            <div class="game-card__media">
-              <img src="assets/img/games/turbo-realm-racing.svg" alt="" width="800" height="600" loading="lazy">
+              <rect width="640" height="560" fill="#060908"/>
+              <circle cx="320" cy="276" r="300" fill="url(#q-glow)"/>
+
+              <!-- washer door -->
+              <circle cx="320" cy="276" r="186" fill="#0d0f10" stroke="#1c1f22" stroke-width="2"/>
+              <circle cx="320" cy="276" r="168" fill="none" stroke="url(#q-ring)" stroke-width="22"/>
+              <circle class="q-dash" cx="320" cy="276" r="182" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="2" stroke-dasharray="3 13"/>
+              <circle cx="320" cy="276" r="156" fill="url(#q-glass)"/>
+              <circle cx="320" cy="276" r="156" fill="none" stroke="#000" stroke-opacity=".6" stroke-width="6"/>
+              <rect x="498" y="250" width="22" height="52" rx="8" fill="url(#q-ring)"/>
+
+              <!-- bubbles -->
+              <g class="q-bubbles" fill="none" stroke="#c8ffe3" stroke-opacity=".35" stroke-width="2">
+                <circle cx="236" cy="352" r="9"/><circle cx="262" cy="388" r="5"/><circle cx="398" cy="366" r="11"/>
+                <circle cx="420" cy="320" r="5"/><circle cx="214" cy="300" r="4"/><circle cx="380" cy="404" r="6"/>
+              </g>
+
+              <!-- the question mark -->
+              <g class="q-mark" filter="url(#q-soft)">
+                <text x="320" y="360" text-anchor="middle" font-family="Anton, Impact, 'Arial Narrow Bold', sans-serif" font-size="236" fill="url(#q-mark)">?</text>
+              </g>
+
+              <!-- glass shine -->
+              <path d="M222 196a130 130 0 0 1 120-58" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="10" stroke-linecap="round"/>
+              <path d="M210 232a128 128 0 0 1 8-18" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="10" stroke-linecap="round"/>
+
+              <text x="320" y="512" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="700" letter-spacing="6" fill="#73737d">FIRST LOOK COMING LATER</text>
+            </svg>
+          </div>
+          <div class="utc-body">
+            <div class="chip-row">
+              <span class="chip" style="--dot:var(--utc-green)"><span class="chip__dot" aria-hidden="true"></span>Prototype</span>
+              <span class="chip">Idle tycoon</span>
             </div>
-            <div class="game-card__body">
-              <div class="game-card__tags"><p class="tag">Racing</p></div>
-              <h3 class="game-card__title"><a href="game1.html">Turbo Realm Racing</a></h3>
-              <p class="game-card__text">Futuristic, high-speed racing through neon highways, dangerous tracks and cinematic worlds.</p>
-              <span class="game-card__cta" aria-hidden="true">
-                View game
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-              </span>
-            </div>
-          </article>
-          <article class="game-card game-card--compact theme-runfinity" data-reveal style="--reveal-delay:0.08s">
-            <div class="game-card__media">
-              <img src="assets/img/games/runfinity.svg" alt="" width="800" height="600" loading="lazy">
-            </div>
-            <div class="game-card__body">
-              <div class="game-card__tags"><p class="tag">Endless runner</p></div>
-              <h3 class="game-card__title"><a href="game2.html">Runfinity</a></h3>
-              <p class="game-card__text">Run, dodge and survive an evolving futuristic world that pushes your reflexes to the limit.</p>
-              <span class="game-card__cta" aria-hidden="true">
-                View game
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-              </span>
-            </div>
-          </article>
-        </div>
+            <h3 class="utc-title" id="utc-title">Under the <em>Counter</em></h3>
+            <p class="utc-pitch">Run an honest laundromat upstairs and a secret business in the basement.</p>
+            <p class="lead">An idle tycoon for phones. Dirty cash only comes clean once it goes through the shop, so you grow the front to grow the racket, and keep the heat down before the inspector drops by.</p>
+            <ol class="utc-loop" role="list" aria-label="How the money moves">
+              <li><span class="pill dirty">Dirty cash</span></li>
+              <li><span class="arrow" aria-hidden="true">&rarr;</span><span class="pill">Wash it</span></li>
+              <li><span class="arrow" aria-hidden="true">&rarr;</span><span class="pill clean">Clean cash</span></li>
+            </ol>
+          </div>
+        </article>
       </div>
     </section>
 
     <!-- Studio -->
-    <section class="section section--alt" id="studio" aria-labelledby="studio-title">
+    <section class="section" id="studio" aria-labelledby="studio-title" style="border-top:1px solid var(--line)">
       <div class="container">
-        <div class="section-head" data-reveal>
-          <p class="eyebrow">The studio</p>
-          <h2 class="h2" id="studio-title">Small studio. Serious about feel.</h2>
-          <p class="lead">DevLokaStudios is an independent studio building mobile-first games. We sweat the details that make a game worth coming back to.</p>
+        <div class="studio-grid">
+          <div data-reveal>
+            <p class="eyebrow">The studio</p>
+            <h2 class="h2 silver" id="studio-title">Built for the world.</h2>
+            <p class="lead" style="margin-top:22px">DevLoka Studios is a game studio from New Delhi, India. Our aim is to build a world-leading game studio from India, starting with fun games anyone can pick up and play.</p>
+            <p class="lead">We design for the phone first: one-thumb controls, rounds that fit into a short break, and moments that make people laugh out loud.</p>
+          </div>
+          <div data-reveal style="--reveal-delay:.08s">
+            <dl class="facts">
+              <div><dt>Company</dt><dd>DevLoka Studios Private Limited</dd></div>
+              <div><dt>Based in</dt><dd>New Delhi, India</dd></div>
+              <div><dt>We make</dt><dd>Casual mobile games</dd></div>
+              <div><dt>Platforms</dt><dd>Android first, then iOS</dd></div>
+            </dl>
+            <div class="founder">
+              <span class="founder__mono" aria-hidden="true">AJ</span>
+              <div class="founder__text">
+                <div class="founder__name">Aditya Jha</div>
+                <div class="founder__role">Founder &amp; CEO &middot; game design and development</div>
+              </div>
+              <a class="btn btn--ghost btn--sm" href="https://www.linkedin.com/in/adityajha-devlokastudios" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                LinkedIn
+              </a>
+            </div>
+          </div>
         </div>
 
         <div class="pillars">
           <div class="pillar" data-reveal>
             <span class="pillar__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V6a2 2 0 0 1 4 0v5"/><path d="M13 10a2 2 0 0 1 4 0v1a2 2 0 0 1 3 1.7V15a7 7 0 0 1-7 7h-1.5a6 6 0 0 1-4.6-2.2L4 16.3a1.8 1.8 0 0 1 2.7-2.4L9 16"/></svg>
             </span>
-            <h3 class="h3">Smooth, optimized gameplay</h3>
-            <p>Responsive controls and steady performance, so every race, run and round feels right.</p>
+            <h3 class="h3">Easy to pick up</h3>
+            <p>Anyone can understand our games in seconds. No long tutorials and no complicated controls.</p>
           </div>
           <div class="pillar" data-reveal style="--reveal-delay:.06s">
             <span class="pillar__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><path d="M17.32 5H6.68a4 4 0 0 0-3.98 3.59l-.9 8.1A2.5 2.5 0 0 0 4.29 19.5c.9 0 1.73-.48 2.17-1.27L8 15.5h8l1.54 2.73c.44.79 1.27 1.27 2.17 1.27a2.5 2.5 0 0 0 2.49-2.81l-.9-8.1A4 4 0 0 0 17.32 5z"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
             </span>
-            <h3 class="h3">Fun that keeps you playing</h3>
-            <p>Quick to learn and satisfying to master — short sessions that have a habit of turning into long ones.</p>
+            <h3 class="h3">Made for phones</h3>
+            <p>Touch-first controls, readable screens and smooth play on the phones people already own.</p>
           </div>
           <div class="pillar" data-reveal style="--reveal-delay:.12s">
             <span class="pillar__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 10l-5 3.7L16.5 20 12 16.6 7.5 20 9 13.7 4 10l6.1-1.2z"/></svg>
             </span>
-            <h3 class="h3">Mobile-first by design</h3>
-            <p>Every game starts on a phone screen, with controls, visuals and menus made for touch from day one.</p>
-          </div>
-          <div class="pillar" data-reveal style="--reveal-delay:.18s">
-            <span class="pillar__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-            </span>
-            <h3 class="h3">Privacy you can check</h3>
-            <p>Every game has its own published <a href="privacy-policy.html">privacy policy</a> explaining what information is used and why.</p>
+            <h3 class="h3">Polished feel</h3>
+            <p>Big hits, funny reactions and plenty of juice. We tune every moment until it feels good to play.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Contact -->
-    <section class="section" id="contact" aria-labelledby="contact-title">
+    <section class="section" id="contact" aria-labelledby="contact-title" style="padding-top:0">
       <div class="container">
-        <div class="contact-panel" data-reveal>
-          <div class="grid-bg" aria-hidden="true"></div>
-          <div class="contact-panel__copy">
-            <p class="eyebrow">Contact</p>
-            <h2 class="h2" id="contact-title">Let’s talk.</h2>
-            <p class="lead">Need help with one of our games, have feedback to share, or want to discuss a business opportunity? Reach the team directly by email.</p>
-          </div>
-          <div class="contact-card">
-            <p class="contact-card__label">Support &amp; business</p>
-            <a class="contact-card__email" href="mailto:devlokstudiossupport@gmail.com">devlokstudiossupport<wbr>@gmail.com</a>
-            <div class="actions">
-              <a class="btn btn--primary" href="mailto:devlokstudiossupport@gmail.com">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-                Send an email
-              </a>
-              <button class="btn btn--ghost" type="button" data-copy="devlokstudiossupport@gmail.com">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2"/></svg>
-                Copy address
-              </button>
+        <div class="contact" data-reveal>
+          <div class="hero__cloud" aria-hidden="true" style="opacity:.6"></div>
+          <p class="eyebrow">Contact</p>
+          <h2 class="h2 silver" id="contact-title">Let&rsquo;s talk.</h2>
+          <p class="lead">Publishers, investors, press and partners: we&rsquo;d love to hear from you. Players, our support team is one email away.</p>
+          <div class="contact-cards">
+            <div class="contact-card">
+              <p class="contact-card__label">Business &amp; publishing</p>
+              <p class="contact-card__who">Aditya Jha, Founder &amp; CEO</p>
+              <a class="contact-card__email" href="mailto:aditya.devlokastudios@gmail.com">aditya.devlokastudios<wbr>@gmail.com</a>
+              <div class="actions">
+                <a class="btn btn--primary" href="mailto:aditya.devlokastudios@gmail.com">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                  Email
+                </a>
+                <button class="btn btn--ghost" type="button" data-copy="aditya.devlokastudios@gmail.com">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2"/></svg>
+                  Copy
+                </button>
+              </div>
+            </div>
+            <div class="contact-card">
+              <p class="contact-card__label">Player support</p>
+              <p class="contact-card__who">Help with any DevLoka game</p>
+              <a class="contact-card__email" href="mailto:devlokstudiossupport@gmail.com">devlokstudiossupport<wbr>@gmail.com</a>
+              <div class="actions">
+                <a class="btn btn--primary" href="mailto:devlokstudiossupport@gmail.com">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                  Email
+                </a>
+                <button class="btn btn--ghost" type="button" data-copy="devlokstudiossupport@gmail.com">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2"/></svg>
+                  Copy
+                </button>
+              </div>
             </div>
           </div>
         </div>
@@ -281,43 +402,53 @@
   <footer class="site-footer">
     <div class="container site-footer__grid">
       <div class="site-footer__about">
-        <a class="brand" href="./" aria-label="DevLokaStudios home">
-          <img class="brand__mark" src="assets/img/logo-mark.svg" alt="" width="34" height="34">
-          <span class="brand__name">DevLoka<span>Studios</span></span>
+        <a class="brand" href="./" aria-label="DevLoka Studios home">
+          <img class="brand__mark" src="favicon.svg" alt="" width="32" height="32">
+          <span class="brand__name">DevLoka Studios</span>
         </a>
-        <p>Independent mobile game studio building fast-paced, polished games for Android.</p>
+        <p>A game studio from New Delhi, India, making fun games anyone can pick up and play.</p>
+        <span class="site-footer__tag">BUILT FOR THE WORLD</span>
       </div>
       <nav class="site-footer__col" aria-labelledby="footer-games">
         <h2 id="footer-games">Games</h2>
         <ul role="list">
-          <li><a href="game1.html">Turbo Realm Racing</a></li>
-          <li><a href="game2.html">Runfinity</a></li>
-          <li><a href="game3.html">GorillaVsHumans</a></li>
-          <li><a href="game4.html">Crownmerge: Hero Defense</a></li>
-          <li><a href="game5.html">Hanged Man</a></li>
+          <li><a href="#ring-fight">Ring Fight</a></li>
+          <li><a href="#under-the-counter">Under the Counter</a></li>
         </ul>
       </nav>
       <nav class="site-footer__col" aria-labelledby="footer-studio">
         <h2 id="footer-studio">Studio</h2>
         <ul role="list">
-          <li><a href="./#studio">About</a></li>
-          <li><a href="./#contact">Contact</a></li>
-          <li><a href="privacy-policy.html">Privacy</a></li>
+          <li><a href="#studio">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="privacy-policy.html">Privacy policies</a></li>
         </ul>
       </nav>
-      <div class="site-footer__col">
-        <h2>Support</h2>
-        <ul role="list">
-          <li><a href="mailto:devlokstudiossupport@gmail.com">devlokstudiossupport@gmail.com</a></li>
-        </ul>
-      </div>
     </div>
     <div class="container">
       <div class="site-footer__bottom">
-        <p>© 2026 DevLokaStudios. All rights reserved.</p>
-        <p><a href="privacy-policy.html">Privacy policies</a></p>
+        <p>&copy; 2026 DevLoka Studios Private Limited. All rights reserved.</p>
+        <p>New Delhi, India</p>
       </div>
     </div>
   </footer>
+
+  <dialog class="lightbox" data-lightbox aria-label="Screenshot viewer">
+    <button class="lightbox__btn lightbox__close" type="button" data-lb-close aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="lightbox__stage" data-lb-stage>
+      <button class="lightbox__btn lightbox__prev" type="button" data-lb-prev aria-label="Previous screenshot">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>
+      </button>
+      <figure>
+        <img data-lb-img src="data:," alt="" width="900" height="1600">
+        <figcaption data-lb-cap></figcaption>
+      </figure>
+      <button class="lightbox__btn lightbox__next" type="button" data-lb-next aria-label="Next screenshot">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </dialog>
 </body>
 </html>

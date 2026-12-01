@@ -1,12 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://devlokastudios.github.io/</loc></url>
-  <url><loc>https://devlokastudios.github.io/game1.html</loc></url>
-  <url><loc>https://devlokastudios.github.io/game2.html</loc></url>
-  <url><loc>https://devlokastudios.github.io/game3.html</loc></url>
-  <url><loc>https://devlokastudios.github.io/game4.html</loc></url>
-  <url><loc>https://devlokastudios.github.io/game5.html</loc></url>
-  <url><loc>https://devlokastudios.github.io/privacy-policy.html</loc></url>
+  <url><loc>https://devlokastudios.github.io/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://devlokastudios.github.io/privacy-policy.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://devlokastudios.github.io/privacy-policy-game1.html</loc></url>
   <url><loc>https://devlokastudios.github.io/privacy-policy-Runfinity.html</loc></url>
   <url><loc>https://devlokastudios.github.io/privacy-policy-GorillaVsHumans.html</loc></url>

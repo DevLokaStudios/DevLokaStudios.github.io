@@ -1,93 +1,44 @@
-# 🎮 DevLokaStudios
+# DevLoka Studios
 
-![Platform](https://img.shields.io/badge/Platform-Android-green)
-![Status](https://img.shields.io/badge/Status-Active-blue)
-![Studio](https://img.shields.io/badge/Studio-DevLokaStudios-black)
+**Built for the world.** DevLoka Studios Private Limited is a game studio from New Delhi, India, making fun mobile games anyone can pick up and play.
 
-Welcome to **DevLokaStudios**, an independent game development studio focused on creating high-quality, engaging, and immersive mobile gaming experiences.
+Website: https://devlokastudios.github.io
 
-🌐 **Website:** https://devlokastudios.github.io
+## Games
 
----
+- **Ring Fight** (in development): shove, throw and belly-flop rivals into the sea. Short, funny rounds for phones.
+- **Under the Counter** (prototype): an idle tycoon. Run an honest laundromat upstairs and a secret business in the basement.
 
-## 🧩 About Us
+## Contact
 
-At DevLokaStudios, we are committed to:
-- 🚀 Delivering smooth and optimized gameplay
-- 🎮 Creating fun and addictive experiences
-- 📱 Building mobile-first games
-- 🔒 Protecting user privacy and data
+- Business and publishing: aditya.devlokastudios@gmail.com
+- Player support: devlokstudiossupport@gmail.com
 
----
+## Editing the website
 
-## 🎮 Our Games
-
-### ⭐ 🦍 GorillaVsHumans
-A fast-paced arcade action game where you play as a powerful gorilla fighting your way through waves of humans across chaotic, interactive environments.
-
-🔗 https://devlokastudios.github.io/game3.html
-
-### ⭐ 👑 Crownmerge: Hero Defense
-Merge heroes, defend the wall and rebirth for crowns in this casual idle tower defense!
-
-🔗 https://devlokastudios.github.io/game4.html
-
-### ⭐ 🏹 Hanged Man (coming soon)
-Shoot the rope, not the man! A physics archery game: read the wind, time your shot and cut the condemned free before the noose wins.
-
-🔗 https://devlokastudios.github.io/game5.html
-
-### 🚗 Turbo Realm Racing
-An action-packed futuristic racing game featuring neon highways, dangerous tracks and ultra-fast gameplay.
-
-🔗 https://devlokastudios.github.io/game1.html
-
-### 🕹️ Runfinity
-A fast-paced endless runner where players push their limits, dodge obstacles, and survive an evolving futuristic world.
-
-🔗 https://devlokastudios.github.io/game2.html
-
----
-
-## 🔒 Privacy Policy
-
-We are committed to protecting user privacy and ensuring transparency in how data is handled.
-
-👉 https://devlokastudios.github.io/privacy-policy.html
-
----
-
-## 📧 Contact & Support
-
-For support, feedback, or business inquiries:
-
-📩 **devlokstudiossupport@gmail.com**
-
----
-
-## 🛠️ Editing the website
-
-The site is plain HTML — no build step. Edit files directly and GitHub Pages publishes them.
+The site is plain HTML, CSS and JavaScript with no build step. Edit the files and push to `main`; GitHub Pages publishes them.
 
 | File | What it is |
 | --- | --- |
-| `index.html` | Home page |
-| `game1.html` … `game5.html` | Game pages (Turbo Realm Racing, Runfinity, GorillaVsHumans, Crownmerge, Hanged Man) |
-| `privacy-policy*.html` | Privacy policy hub and per-game policies |
-| `404.html` | "Page not found" page |
-| `assets/css/site.css` | All styles (colours, fonts, layout) |
-| `assets/js/site.js` | Small interactions: menu, starfield, scroll effects |
-| `assets/img/games/*.svg` | Game cover art |
-| `assets/img/og/*.png` | Link-preview images for social media |
-| `app-ads.txt`, `ping.json` | Ad network verification and status check — keep these |
+| `index.html` | Home page: hero, Ring Fight, Under the Counter, studio, contact |
+| `privacy-policy.html` | List of every app's privacy policy |
+| `privacy-policy-*.html` | One privacy policy per app. **Keep these URLs unchanged**: the Play Store listings link to them |
+| `404.html` | "Page not found" page (uses absolute `/` links on purpose) |
+| `assets/css/site.css` | All styles. Colours and fonts are at the top under `:root` |
+| `assets/js/site.js` | Menu, scroll reveals, gameplay video, screenshot viewer, copy-email buttons |
+| `assets/img/ring-fight/` | Ring Fight poster, screenshots, icon and video poster (WebP) |
+| `assets/video/ring-fight-gameplay.mp4` | 30-second gameplay loop (muted until the visitor turns sound on) |
+| `assets/img/og/og-home.jpg` | Link-preview image for WhatsApp, LinkedIn, X and the like |
+| `favicon.svg`, `assets/img/*.png` | Logo mark and app icons |
+| `app-ads.txt`, `ping.json` | Ad network verification and status check: **keep these** |
+| `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
-**Adding a Google Play link:** each game page has a hidden *Get it on Google Play* button. Paste the game's Play Store URL into its `href` and delete the word `hidden`.
+**After changing `site.css` or `site.js`:** change the `?v=2026-12-01` tag on their links in every `.html` file (for example to today's date), so visitors' browsers fetch the new file instead of a cached one.
 
----
+**Adding a new privacy policy:** copy one of the `privacy-policy-*.html` files, change the game name and text, then add a row for it in `privacy-policy.html` and a line in `sitemap.xml`.
 
-## ⚖️ Legal
+## Legal
 
-© DevLokaStudios. All Rights Reserved.
-All trademarks, logos, and game content are the property of DevLokaStudios.
+© 2026 DevLoka Studios Private Limited. All rights reserved. All trademarks, logos and game content belong to DevLoka Studios.
 
-Fonts: [Inter](https://github.com/rsms/inter) and [Unbounded](https://github.com/googlefonts/unbounded), both under the SIL Open Font License (see `assets/fonts/`).
+Fonts: [Inter](https://github.com/rsms/inter) (SIL Open Font License, in `assets/fonts/`) and [Anton](https://fonts.google.com/specimen/Anton) (SIL Open Font License, loaded from Google Fonts).
