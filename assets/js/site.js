@@ -101,6 +101,38 @@
     revealEls.forEach(function (el) { el.classList.add("is-visible"); });
   }
 
+  /* ---------- Ticker band: always enough words to fill the screen ---------- */
+  var track = document.querySelector("[data-ticker]");
+  if (track) {
+    var band = track.parentElement;
+    var SET = 6; /* words in one set */
+    var setHTML = Array.prototype.slice.call(track.children, 0, SET)
+      .map(function (el) { return el.outerHTML; }).join("");
+    var perHalf = Math.round(track.children.length / SET / 2);
+    var fillTicker = function () {
+      var setW = 0;
+      for (var i = 0; i < SET && i < track.children.length; i++) setW += track.children[i].getBoundingClientRect().width;
+      if (!setW || !band.offsetWidth) return;
+      /* each half must be at least as wide as the band, so the loop never shows an empty end */
+      var need = Math.max(1, Math.ceil(band.offsetWidth / setW));
+      if (need === perHalf) return;
+      perHalf = need;
+      var html = "";
+      for (var j = 0; j < need * 2; j++) html += setHTML;
+      track.innerHTML = html;
+      track.style.setProperty("--sets", need);
+    };
+    fillTicker();
+    if ("ResizeObserver" in window) {
+      /* band: window resizes; track: the display font finishing loading */
+      var tickerRo = new ResizeObserver(fillTicker);
+      tickerRo.observe(band);
+      tickerRo.observe(track);
+    } else {
+      window.addEventListener("resize", fillTicker);
+    }
+  }
+
   /* ---------- Toast + copy email ---------- */
   var toast;
   function showToast(message) {

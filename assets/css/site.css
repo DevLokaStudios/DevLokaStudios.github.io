@@ -523,11 +523,14 @@ ol[role="list"] { list-style: none; margin: 0; padding: 0; }
 
 /* ---------- Ticker band ---------- */
 .ticker-wrap {
+  /* room above and below for the tilt (rises ~1.75vw at the screen edges) and the glow */
+  --tilt-room: calc(1.8vw + 56px);
   position: relative;
   z-index: 2;
   overflow: hidden;
-  padding: 28px 0;
-  margin: -28px 0;
+  padding: var(--tilt-room) 0;
+  margin: calc(var(--tilt-room) * -1) 0;
+  pointer-events: none;
 }
 .ticker {
   width: 110%;
@@ -540,7 +543,8 @@ ol[role="list"] { list-style: none; margin: 0; padding: 0; }
 .ticker__track {
   display: flex;
   width: max-content;
-  animation: ticker 34s linear infinite;
+  /* the track is two identical halves; site.js sets --sets (word sets per half) to fill the screen */
+  animation: ticker calc(var(--sets, 2) * 34s) linear infinite;
 }
 .ticker__track span {
   display: inline-flex;
@@ -823,8 +827,8 @@ ol[role="list"] { list-style: none; margin: 0; padding: 0; }
   animation: bob 4s ease-in-out infinite;
 }
 @keyframes bob {
-  0%, 100% { transform: translateY(0) rotate(-3deg); }
-  50% { transform: translateY(-8px) rotate(3deg); }
+  0%, 100% { transform: translateY(4px) rotate(-3deg); }
+  50% { transform: translateY(-4px) rotate(3deg); }
 }
 .utc-art .q-dash {
   transform-box: fill-box;

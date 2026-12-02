@@ -33,7 +33,7 @@ The site is plain HTML, CSS and JavaScript with no build step. Edit the files an
 | `app-ads.txt`, `ping.json` | Ad network verification and status check: **keep these** |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
-**After changing `site.css` or `site.js`:** change the `?v=2026-12-01` tag on their links in every `.html` file (for example to today's date), so visitors' browsers fetch the new file instead of a cached one.
+**After changing `site.css` or `site.js`:** change the `?v=2026-12-02` tag on their links in every `.html` file (for example to today's date), so visitors' browsers fetch the new file instead of a cached one.
 
 **Adding a new privacy policy:** copy one of the `privacy-policy-*.html` files, change the game name and text, then add a row for it in `privacy-policy.html` and a line in `sitemap.xml`.
 
