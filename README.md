@@ -2,7 +2,7 @@
 
 **Built for the world.** DevLoka Studios Private Limited is a game studio from New Delhi, India, making fun mobile games anyone can pick up and play.
 
-Website: https://devlokastudios.github.io
+Website: https://devlokastudios.com
 
 ## Games
 
