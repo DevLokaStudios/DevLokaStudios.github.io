@@ -195,10 +195,11 @@
   });
 
   /* ---------- Screenshot rail arrows ---------- */
-  var rail = document.querySelector("[data-rail]");
-  if (rail) {
-    var prev = document.querySelector("[data-rail-prev]");
-    var next = document.querySelector("[data-rail-next]");
+  /* every game has a rail of its own, with its own arrows */
+  Array.prototype.forEach.call(document.querySelectorAll("[data-rail]"), function (rail) {
+    var group = rail.closest(".shots") || document;
+    var prev = group.querySelector("[data-rail-prev]");
+    var next = group.querySelector("[data-rail-next]");
     var step = function () {
       var item = rail.querySelector(".shot");
       return item ? (item.getBoundingClientRect().width + 16) * 2 : rail.clientWidth * 0.8;
@@ -244,7 +245,7 @@
       rail.scrollTo({ left: Math.round(rail.scrollLeft / w) * w, behavior: "smooth" });
     });
     rail.addEventListener("dragstart", function (e) { e.preventDefault(); });
-  }
+  });
 
   /* ---------- Screenshot viewer ---------- */
   var box = document.querySelector("[data-lightbox]");
@@ -253,6 +254,8 @@
     var img = box.querySelector("[data-lb-img]");
     var cap = box.querySelector("[data-lb-cap]");
     var current = 0;
+    /* the arrows stay inside the pictures of one game */
+    var all = shots;
 
     var show = function (i) {
       current = (i + shots.length) % shots.length;
@@ -260,16 +263,22 @@
       var thumb = btn.querySelector("img");
       var fig = btn.closest("figure");
       var caption = fig ? fig.querySelector("figcaption") : null;
+      if (thumb) {
+        img.width = thumb.width >= thumb.height ? 1600 : 900;
+        img.height = Math.round((img.width * thumb.getAttribute("height")) / thumb.getAttribute("width"));
+      }
       img.src = btn.getAttribute("data-shot");
       img.alt = thumb ? thumb.alt : "";
       cap.textContent = caption ? caption.firstChild.textContent + " · " + caption.querySelector("span").textContent : "";
     };
 
-    shots.forEach(function (btn, i) {
+    all.forEach(function (btn) {
       var thumb = btn.querySelector("img");
       btn.setAttribute("aria-label", "View bigger: " + (thumb ? thumb.alt : "screenshot"));
       btn.addEventListener("click", function () {
-        show(i);
+        var rail = btn.closest("[data-rail]");
+        shots = rail ? Array.prototype.slice.call(rail.querySelectorAll("[data-shot]")) : all;
+        show(shots.indexOf(btn));
         box.showModal();
       });
     });
